@@ -17,10 +17,10 @@
     <nav class="navbar navbar-expand-lg navbar-dark bg-ink sticky-top">
       <div class="container">
 
-       
-        
-         <a class="navbar-brand brand" href="#top">STERLING <span>FASHIONS</span></a>
-      
+
+
+        <a class="navbar-brand brand" href="#top">STERLING <span>FASHIONS</span></a>
+
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav"
           aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
@@ -178,9 +178,7 @@
           <!-- Product Image Grid -->
           <div class="row g-4">
             <div class="col-6 col-md-4 col-lg-3" v-for="product in filteredGallery" :key="product.name + product.img">
-              <article  class="gallery-product-card h-100"
-  @click="openProductPage(product)"
-  style="cursor: pointer;">
+              <article class="gallery-product-card h-100" @click="openProductPage(product)" style="cursor: pointer;">
                 <div class="gallery-product-image">
                   <img :src="product.img" :alt="product.name" loading="lazy" />
 
@@ -242,104 +240,96 @@
         </div>
       </section>
 
-      <!-- COMPLIANCE
-      <section id="compliance" class="compliance-section py-5">
-  <div class="container-fluid px-3 px-lg-4">
 
-   
-    <div class="row align-items-center g-4 mb-4 mb-lg-5">
+      <!-- --------certificate------ -->
+       <section class="certificate">
+         <div class="row align-items-center g-4 mb-2 mb-lg-5 p-2">
+        <!-- LEFT CONTENT -->
+        <div class="col-lg-6">
+          <span class="eyebrow">OUR COMMITMENT</span>
 
-      <!-- LEFT CONTENT -->
-      <section id="compliance" class="compliance-section py-5">
-        <div class="container-fluid px-3 px-lg-4">
-          <!-- TOP SECTION -->
-          <div class="row align-items-center g-4 mb-4 mb-lg-5">
-            <!-- LEFT CONTENT -->
-            <div class="col-lg-6">
-              <span class="eyebrow">OUR COMMITMENT</span>
+          <h1 class="main-title">Compliance and Certifications</h1>
 
-              <h1 class="main-title">Compliance and Certifications</h1>
+          <p class="description mb-0">
+            We strictly follow government regulations and international
+            standards to ensure high quality, safety and transparency in
+            our import and export operations. Our registration and
+            certifications reflect our commitment to serving our customers
+            with trust and integrity.
+          </p>
+        </div>
 
-              <p class="description mb-0">
-                We strictly follow government regulations and international
-                standards to ensure high quality, safety and transparency in
-                our import and export operations. Our registration and
-                certifications reflect our commitment to serving our customers
-                with trust and integrity.
-              </p>
+        <!-- TOP CERTIFICATE CARDS -->
+        <div class="col-lg-6">
+          <div class="row g-3">
+            <div class="col-6 col-md-3">
+              <div class="mini-card">
+                <div class="bangladesh-seal">🇧🇩</div>
+                <h3>Government of Bangladesh</h3>
+                <p>
+                  Office of the Chief Controller of Imports and Exports
+                  (ERC)
+                </p>
+              </div>
             </div>
 
-            <!-- TOP CERTIFICATE CARDS -->
-            <div class="col-lg-6">
-              <div class="row g-3">
-                <div class="col-6 col-md-3">
-                  <div class="mini-card">
-                    <div class="bangladesh-seal">🇧🇩</div>
-                    <h3>Government of Bangladesh</h3>
-                    <p>
-                      Office of the Chief Controller of Imports and Exports
-                      (ERC)
-                    </p>
-                  </div>
-                </div>
+            <div class="col-6 col-md-3">
+              <div class="mini-card">
+                <h3>ERC No:</h3>
+                <div class="erc-number">26032611150226</div>
+                <p>Export Registration Certificate</p>
+              </div>
+            </div>
 
-                <div class="col-6 col-md-3">
-                  <div class="mini-card">
-                    <h3>ERC No:</h3>
-                    <div class="erc-number">26032611150226</div>
-                    <p>Export Registration Certificate</p>
-                  </div>
-                </div>
+            <div class="col-6 col-md-3">
+              <div class="mini-card">
+                <div class="round-seal">✦</div>
+                <h3>National Board of Revenue</h3>
+                <strong class="nbr-text">NBR</strong>
+              </div>
+            </div>
 
-                <div class="col-6 col-md-3">
-                  <div class="mini-card">
-                    <div class="round-seal">✦</div>
-                    <h3>National Board of Revenue</h3>
-                    <strong class="nbr-text">NBR</strong>
-                  </div>
-                </div>
-
-                <div class="col-6 col-md-3">
-                  <div class="mini-card">
-                    <div class="export-symbol">↗</div>
-                    <h3>Bangladesh Export Promotion Bureau</h3>
-                  </div>
-                </div>
+            <div class="col-6 col-md-3">
+              <div class="mini-card">
+                <div class="export-symbol">↗</div>
+                <h3>Bangladesh Export Promotion Bureau</h3>
               </div>
             </div>
           </div>
-
-          <!-- BOTTOM SECTION -->
-          <div>
-            <!-- LARGE CERTIFICATE IMAGE -->
-
-            <div class="certificate-frame">
-              <img src="image/certificate.png" class="main-certificate" />
-              </a>
-              <img src="image/certificate-1.png" class="main-certificate" />
-              </a>
-              <img src="image/certificate-2.png" class="main-certificate" />
-              </a>
-              <img src="image/certificate-3.png" class="main-certificate" />
-              </a>
-            </div>
-
-          </div>
         </div>
-      </section>
+      </div>
 
+      <!-- BOTTOM SECTION -->
+      
+        <!-- LARGE CERTIFICATE IMAGE -->
+
+        <div class="certificate-frame">
+          <img src="image/certificate.png" class="main-certificate" />
+          </a>
+          <img src="image/certificate-1.png" class="main-certificate" />
+          </a>
+          <img src="image/certificate-2.png" class="main-certificate" />
+          </a>
+          <img src="image/certificate-3.png" class="main-certificate" />
+          </a>
+        </div>
+
+     
+       </section>
       <!-- OFFER -->
       <section id="offer" class="py-section px-3">
         <div>
           <h2>What we offer</h2>
           <ul class="check offer-list">
-            <li v-for="o in offers" :key="o">{{ o }}</li>
+            <li v-for="(o, index) in offers" :key="index">
+              {{ o }}
+            </li>
           </ul>
         </div>
       </section>
 
       <!-- CONTACT -->
-      <section id="contact" class="contact py-section px-3">
+      <!-- <section id="contact" class="contact py-section px-3">
         <div class="container">
           <div class="row g-5">
             <div class="col-lg-5">
@@ -394,17 +384,271 @@
             </div>
           </div>
         </div>
-      </section>
+      </section> -->
     </main>
-
-    <footer class="bg-ink text-light-muted py-4 small">
-      <div class="d-flex flex-wrap justify-content-between gap-2">
-        <span>&copy; {{ year }} Sterling Fashions. Innovation meets
-          elegance.</span>
-        <a href="#top" class="text-light-muted">Back to top</a>
-      </div>
-    </footer>
+      <!-- <footer class="bg-ink text-light-muted py-4 small">
+    <div class="d-flex flex-wrap justify-content-between gap-2">
+      <span>&copy; {{ year }} Sterling Fashions. Innovation meets
+        elegance.</span>
+      <a href="#top" class="text-light-muted">Back to top</a>
+    </div>
+  </footer> -->
   </div>
+    <div id="app2" class="stubknot">
+      <nav class="navbar navbar-expand-lg sticky-top navbar-dark">
+        <div class="container">
+          <a class="brand" href="#top">stubknot</a>
+          <button
+            class="navbar-toggler"
+            data-bs-toggle="collapse"
+            data-bs-target="#nav"
+            aria-label="Menu"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item" v-for="l in links" :key="l[0]">
+                <a class="nav-link" :href="'#'+l[0]">{{ l[1] }}</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <header class="hero" id="top">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-7">
+              <h1>Handmade homeware, woven in Bangladesh</h1>
+              <hr class="rule" />
+              <p class="fs-5">
+                Rugs, baskets, planters and pet beds made from jute, cotton,
+                water hyacinth and other natural fibres by more than 100 rural
+                artisans.
+              </p>
+              <a href="#collections" class="btn btn-gold btn-lg me-2"
+                >Browse collections</a
+              >
+              <a href="#contact" class="btn btn-outline-light btn-lg"
+                >Request a quote</a
+              >
+            </div>
+            <div class="col-lg-5 text-center">
+              <img
+                src="images/p04-1.jpg"
+                alt="Round jute rug in a living room"
+              />
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section id="why" class="why">
+        <div class="container">
+          <h2>Why choose us</h2>
+          <hr class="rule" />
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4" v-for="(w,i) in why" :key="w.t">
+              <div class="why-card">
+                <div class="dot">{{ w.i }}</div>
+                <h3>{{ w.t }}</h3>
+                <p>{{ w.d }}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="materials" class="cream">
+        <div class="container">
+          <h2>Natural and sustainable materials</h2>
+          <hr class="rule" />
+          <div class="row g-4">
+            <div class="col-6 col-md-3 mat" v-for="m in mats" :key="m.name">
+              <img :src="'images/'+m.img" :alt="m.name" loading="lazy" />
+              <p>{{ m.name }}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="collections">
+        <div class="container">
+          <h2>Our collections</h2>
+          <hr class="rule" />
+          <div class="mb-4 d-flex flex-wrap gap-2">
+            <button
+              class="btn btn-sm btn-outline-green"
+              :class="{active: !active}"
+              @click="active=null"
+            >
+              All collections
+            </button>
+            <button
+              v-for="c in cats"
+              :key="c.id"
+              class="btn btn-sm btn-outline-green"
+              :class="{active: active&&active.id===c.id}"
+              @click="open(c)"
+            >
+              {{ c.name }}
+            </button>
+          </div>
+
+          <div v-if="!active" class="row g-4">
+            <div class="col-6 col-md-4 col-lg-3" v-for="c in cats" :key="c.id">
+              <div
+                class="cat-card"
+                role="button"
+                tabindex="0"
+                @click="open(c)"
+                @keyup.enter="open(c)"
+              >
+                <div class="bar"></div>
+                <img :src="'images/'+c.cover" :alt="c.name" loading="lazy" />
+                <div class="p-3">
+                  <div class="t">{{ c.name }}</div>
+                  <small class="text-muted"
+                    >{{ c.tag }} · {{ c.imgs.length }} designs</small
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div v-else>
+            <h3 class="mb-0">{{ active.name }}</h3>
+            <p class="text-muted">{{ active.tag }}</p>
+            <div class="row g-3 grid">
+              <div
+                class="col-6 col-md-4 col-lg-3"
+                v-for="(im,i) in active.imgs"
+                :key="im"
+              >
+                <img
+                  :src="'images/'+im"
+                  :alt="active.name+' design '+(i+1)"
+                  loading="lazy"
+                  @click="lb=i"
+                />
+              </div>
+            </div>
+            <div class="mt-4">
+              <a href="#contact" class="btn btn-gold"
+                >Ask about {{ active.name }}</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="artisans" class="cream art">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+              <img
+                src="images/p56-1.jpg"
+                alt="Women artisans weaving rugs on looms"
+              />
+            </div>
+            <div class="col-lg-6">
+              <h2>Sotoronji: the heritage we weave</h2>
+              <hr class="rule" />
+              <p>
+                Every piece starts on a loom in a rural workshop. Our network of
+                100+ skilled craftspeople across Bangladesh weaves each rug and
+                basket by hand.
+              </p>
+              <p>
+                We offer small-batch and bulk orders, and we can make custom
+                designs for your brand or home.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="container">
+          <h2>Let’s weave dreams together</h2>
+          <hr class="rule" />
+          <div class="row g-4">
+            <div class="col-lg-5 d-grid gap-3 align-content-start">
+              <div class="contact-card">
+                <small class="text-muted">Email</small><br />
+                <a href="mailto:info@stubknot.com">info@stubknot.com</a><br />
+                <a href="mailto:mishkatulimamtuhin@gmail.com"
+                  >mishkatulimamtuhin@gmail.com</a
+                >
+              </div>
+              <div class="contact-card">
+                <small class="text-muted">Phone / WhatsApp</small><br />
+                <a href="https://wa.me/8801604668056">01604 668056</a>
+              </div>
+              <div class="contact-card">
+                <small class="text-muted">Website</small><br />Stubknot.com
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="n">Your name</label
+                  ><input id="n" class="form-control" v-model="f.name" />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="e">Your email</label
+                  ><input
+                    id="e"
+                    type="email"
+                    class="form-control"
+                    v-model="f.email"
+                  />
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="c">Collection</label>
+                  <select id="c" class="form-select" v-model="f.cat">
+                    <option value="">Choose a collection</option>
+                    <option v-for="c in cats" :key="c.id">{{ c.name }}</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="m"
+                    >Quantity, sizes or custom design ideas</label
+                  ><textarea
+                    id="m"
+                    rows="4"
+                    class="form-control"
+                    v-model="f.msg"
+                  ></textarea>
+                </div>
+                <div class="col-12">
+                  <a class="btn btn-gold btn-lg" :href="mailto">Send enquiry</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <div class="container d-flex flex-wrap justify-content-between gap-2">
+          <span class="brand text-white">stubknot</span
+          ><span>Bangladesh-based | Handmade | Homeloved</span>
+        </div>
+      </footer>
+
+      <div class="lb" v-if="lb!==null && active" @click.self="lb=null">
+        <button class="x" @click="lb=null" aria-label="Close">×</button>
+        <button class="p" @click="step(-1)" aria-label="Previous">‹</button>
+        <img :src="'images/'+active.imgs[lb]" :alt="active.name" />
+        <button class="n" @click="step(1)" aria-label="Next">›</button>
+      </div>
+    </div>
+
+
+
+
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/vue@3.4.38/dist/vue.global.prod.js"></script>
